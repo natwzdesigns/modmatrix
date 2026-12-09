@@ -29,8 +29,38 @@ const CLIENTS = [
       }
     ]
   },
-
-  {
+      {
+    id:          "horion",
+    name:        "Horion Client",
+    thumb:       "assets/horion.webp",
+    thumbDetail: "../assets/horion.webp",
+    platforms:   ["bedrock"],
+    tags:        ["Hack Client", "Free"],
+    version:     "Latest",
+    status:      "active",
+    desc:        "One of the most recognised free Minecraft Bedrock hack clients, featuring an extensive collection of combat, movement, visual, world and player modules with a fully customisable ClickGUI.",
+    longDesc:    "Horion Client is a long-established Minecraft Bedrock Edition utility client designed for Windows players seeking extensive gameplay customisation. It features a comprehensive collection of modules covering combat automation, movement enhancements, visual utilities, building assistance and inventory management. With its customisable ClickGUI, TabGUI, configurable keybinds and built-in command system, Horion offers a versatile all-in-one client experience.",
+    features: [
+      "Combat: KillAura, Reach, AutoClicker",
+      "Visual: ESP, Tracers, Fullbright, Xray",
+      "Movement: Fly, Speed, AirJump, NoFall",
+      "World: Scaffold, Nuker, FastBreak",
+      "Player: AutoArmor, AutoTotem, InventoryCleaner",
+      "Customisable ClickGUI and TabGUI",
+      "Built-in commands and configurable keybinds",
+      "Free to use — Windows Bedrock Edition"
+    ],
+    versions: [
+      {
+        ver:   "Latest",
+        label: "Latest",
+        date:  "2026-12",
+        dlUrl: "https://link-target.net/463794/whVOVqAP10lo",
+        notes: "Full Minecraft Bedrock Edition 1.26.70 support."
+      }
+    ]
+  },
+    {
     id:          "echo",
     name:        "Echo Client",
     thumb:       "assets/echo.webp",
